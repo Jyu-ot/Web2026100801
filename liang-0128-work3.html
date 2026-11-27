@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<style>
+.page {
+display: inline-block;
+background-color: #FFECD6;
+box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+text-align: left;
+max-width: 720px;
+}
+
+* {
+box-sizing: border-box;
+}
+
+html {
+background-color: #efe2cf;
+}
+
+body {
+min-height: 100vh;
+margin: 0;
+padding: 48px 18px;
+background-color: #efe2cf;
+background-image: radial-gradient(circle at 18% 8%, #fbf3e6 0, #efe2cf 56%, #e4d2ba 100%);
+color: #3d2b1f;
+font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+font-size: 16px;
+line-height: 1.9;
+text-align: center;
+}
+
+.inner {
+padding: 48px 56px 38px;
+border-top: 6px solid #a8402c;
+}
+
+.hero {
+padding-bottom: 28px;
+border-bottom: 1px solid rgba(120, 80, 50, 0.28);
+}
+
+.eyebrow {
+margin: 0 0 10px;
+color: #a4623c;
+font-size: 12px;
+letter-spacing: 0.26em;
+text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+margin: 0;
+color: #3a2418;
+font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+font-weight: 700;
+line-height: 1.35;
+letter-spacing: 0.02em;
+}
+
+h1 {
+margin: 4px 0 14px;
+font-size: 40px;
+text-align: center;
+}
+
+.hero-sub {
+margin: 0;
+color: #6b4a34;
+font-size: 16px;
+text-align: center;
+letter-spacing: 0.08em;
+}
+
+.hero-meta {
+margin: 16px 0 0;
+color: #8a6a52;
+font-size: 13px;
+text-align: center;
+letter-spacing: 0.06em;
+}
+
+.intro,
+.schedule,
+.links,
+.notice {
+margin-top: 32px;
+}
+
+h2 {
+font-size: 25px;
+margin-bottom: 16px;
+}
+
+h3 {
+font-size: 20px;
+margin-bottom: 12px;
+}
+
+p {
+margin: 0 0 16px;
+text-align: justify;
+}
+
+p:last-child {
+margin-bottom: 0;
+}
+
+p::first-letter {
+color: #9c4426;
+font-size: 1.3em;
+font-weight: 700;
+}
+
+div::first-line {
+letter-spacing: 0.06em;
+}
+
+p#intro {
+margin-top: 22px;
+padding: 16px 18px;
+background: #f8e0bf;
+border-left: 5px solid #a8402c;
+color: #7a2f1b;
+font-size: 1.05em;
+font-weight: 700;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+table-layout: fixed;
+background: rgba(255, 252, 246, 0.45);
+font-size: 13.5px;
+line-height: 1.65;
+}
+
+th,
+td {
+padding: 11px 9px;
+border-bottom: 1px solid rgba(120, 80, 50, 0.22);
+text-align: left;
+vertical-align: top;
+word-wrap: break-word;
+}
+
+th {
+background: #5a3624;
+color: #fff8ec;
+font-size: 12.5px;
+font-weight: 600;
+letter-spacing: 0.08em;
+}
+
+th:nth-child(1) {
+width: 9%;
+}
+
+th:nth-child(2) {
+width: 18%;
+}
+
+th:nth-child(3) {
+width: 22%;
+}
+
+th:nth-child(4) {
+width: 33%;
+}
+
+th:nth-child(5) {
+width: 18%;
+}
+
+tr:nth-child(even) td {
+background: rgba(255, 255, 255, 0.28);
+}
+
+td:first-child {
+color: #a4623c;
+font-weight: 700;
+}
+
+.table-foot td {
+background: #f2d7b6;
+color: #5a3b26;
+font-size: 12.5px;
+text-align: right;
+}
+
+div table a {
+color: #8a3a22;
+font-weight: 700;
+text-decoration: none;
+border-bottom: 1px dotted #b06a44;
+}
+
+div table a:hover {
+color: #b23a2b;
+border-bottom-style: solid;
+}
+
+a:link {
+color: #7a4a2e;
+text-decoration: none;
+}
+
+a:visited {
+color: #8a6a52;
+}
+
+a:hover {
+color: #b23a2b;
+text-decoration: underline;
+}
+
+a:active {
+color: #6f2a1c;
+}
+
+.link-row {
+display: flex;
+gap: 14px;
+}
+
+a.red,
+a.blue {
+display: block;
+flex: 1 1 0;
+padding: 14px 18px;
+border-radius: 999px;
+color: #fff8ef;
+font-size: 15px;
+font-weight: 700;
+letter-spacing: 0.04em;
+text-align: center;
+text-decoration: none;
+transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+a.red {
+background: #a8402c;
+box-shadow: 0 8px 18px rgba(120, 50, 30, 0.22);
+}
+
+a.blue {
+background: #2f5d7a;
+box-shadow: 0 8px 18px rgba(30, 70, 100, 0.20);
+}
+
+a.red:hover,
+a.blue:hover {
+color: #ffffff;
+text-decoration: none;
+transform: translateY(-2px);
+}
+
+a.red:hover {
+background: #8d3223;
+}
+
+a.blue:hover {
+background: #244b64;
+}
+
+.notice {
+padding: 22px 24px;
+background: #f7e3c8;
+border: 1px solid rgba(150, 100, 60, 0.25);
+border-left: 6px solid #a8402c;
+}
+
+.notice p {
+color: #5a3b26;
+font-size: 13.5px;
+line-height: 1.95;
+text-align: left;
+}
+
+.footer {
+margin-top: 30px;
+padding-top: 18px;
+border-top: 1px solid rgba(120, 80, 50, 0.22);
+color: #8a6a52;
+font-size: 12px;
+text-align: center;
+letter-spacing: 0.06em;
+}
+
+@media (max-width: 760px) {
+body {
+padding: 18px 10px;
+}
+
+.inner {
+padding: 34px 22px 28px;
+}
+
+h1 {
+font-size: 30px;
+}
+
+h2 {
+font-size: 22px;
+}
+
+h3 {
+font-size: 18px;
+}
+
+table {
+font-size: 12px;
+}
+
+th,
+td {
+padding: 9px 6px;
+}
+
+.link-row {
+display: block;
+}
+
+a.red,
+a.blue {
+margin-bottom: 12px;
+}
+}
+</style>
+</head>
+<body>
+<div class=page>
+<div class=inner>
+
+<div class="hero">
+<p class="eyebrow">BASS CLUB · OPEN DAY 2026</p>
+<h1>影像与文学讨论夜 · <br>Film &amp; Literature Talk</h1>
+<p class="hero-sub">校园贝斯社 · 2026 秋季招新开放日</p>
+<p class="hero-meta">11 月 29 日（周六）19:00 · 大学生活动中心 302 · 限 24 席</p>
+</div>
+
+<div class="intro">
+<h2 id="intro">当琴弦遇见文字，我们在一部电影里相遇</h2>
+<p>校园贝斯社的秋季招新，今年不摆展台，也不急着让你当场弹一首。我们想先请你坐下来，看一段电影，读几页书，再聊聊那些被低音悄悄放大的句子。无论你已经会弹贝斯，还是只在耳机里偷偷想象过舞台，这一夜都欢迎你来。</p>
+<p>现场会一起重看《千与千寻》里千寻穿过隧道的那一段，也会翻开《小王子》The Little Prince，读一读狐狸说的“驯养”。当画面停下，低音会接住那些没有说完的话：一段稳稳的根音、一句轻轻的哼唱，都是我们对故事的回答。</p>
+<p>如果你愿意把喜欢的故事带来，我们准备了四条加入路径：演奏、创作、影评与活动执行。你不需要很厉害才开始，只需要带着一点好奇，在“讨论主题”里写下你想聊的那本书或那部电影。我们会从这些名字里，找到下一次排练的开场白。</p>
+<p id="intro">重要提示：活动于 11 月 29 日 19:00 准时开始，18:40 开放入场；请自带一本想分享的书，现场备有热饮与谱架。为保证讨论质量，本场限 24 人，报名后请留意短信确认。</p>
+</div>
+
+<div class="schedule">
+<h3>第六期 · 报名名单与讨论主题</h3>
+<table>
+<tr>
+<th>编号</th>
+<th>分享人</th>
+<th>学院</th>
+<th>讨论主题</th>
+<th>报名状态</th>
+</tr>
+<tr>
+<td>01</td>
+<td>林小满</td>
+<td>文学院</td>
+<td>《小王子》：驯养、告别与回望</td>
+<td>已确认</td>
+</tr>
+<tr>
+<td>02</td>
+<td>周予安</td>
+<td>新闻与传播学院</td>
+<td>《千与千寻》：名字、遗忘与长大</td>
+<td>已确认</td>
+</tr>
+<tr>
+<td>03</td>
+<td>沈砚</td>
+<td>音乐学院</td>
+<td>《海上钢琴师》：琴键上的孤独</td>
+<td>待确认</td>
+</tr>
+<tr>
+<td>04</td>
+<td>顾青禾</td>
+<td>外国语学院</td>
+<td>《边城》：等待与渡口</td>
+<td>已确认</td>
+</tr>
+<tr>
+<td>05</td>
+<td>陈屿</td>
+<td>历史文化学院</td>
+<td>《步履不停》：来不及说的话</td>
+<td>候补</td>
+</tr>
+<tr class="table-foot">
+<td colspan="5">报名前请先阅读<a href="#intro">活动介绍与重要提示</a>，确认时间与席位后再提交。</td>
+</tr>
+</table>
+</div>
+
+<div class="links">
+<div class="link-row">
+<a class="red" href="https://jyu-ot.github.io/Web2026100801/work2/liang-0128-work2.html#show">查看往期活动照片</a>
+<a class="blue" href="https://jyu-ot.github.io/Web2026100801/work2/liang-0128-work2.html#sign">在线咨询活动详情</a>
+</div>
+</div>
+
+<div class="notice">
+<p>公告一：活动时间为 11 月 29 日（周六）19:00—21:00，地点在大学生活动中心 302 光影排练室。<br>18:40 开始入场，请预留签到与调音时间。</p>
+<p>公告二：本场限 24 人，报名截止 11 月 28 日 20:00。<br>名额满后自动进入候补，候补结果将在 11 月 28 日 22:00 前短信通知。</p>
+<p>公告三：现场提供热饮、谱架与纸笔，请自带一本想分享的书。<br>活动期间请将手机调至静音；如需录音或拍摄，请先征得分享人同意。</p>
+</div>
+
+<p class="footer">校园贝斯社 · 2026 秋季招新 · 本页面为 Web 前端课程作业</p>
+
+</div>
+</div>
+</body>
+</html>

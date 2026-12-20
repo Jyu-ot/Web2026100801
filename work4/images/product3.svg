@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="云朵豆腐猫砂 6L">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f4eb"/>
+      <stop offset="100%" stop-color="#f8f3e4"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="100%" stop-color="#f5ead8"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3c8b69"/>
+      <stop offset="100%" stop-color="#6fb08c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4e6d58" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- soft clouds -->
+  <g fill="#ffffff" opacity="0.75">
+    <ellipse cx="58" cy="54" rx="34" ry="17"/>
+    <ellipse cx="78" cy="44" rx="26" ry="19"/>
+    <ellipse cx="98" cy="55" rx="30" ry="15"/>
+    <ellipse cx="338" cy="238" rx="34" ry="15"/>
+    <ellipse cx="356" cy="230" rx="22" ry="14"/>
+    <ellipse cx="318" cy="240" rx="24" ry="12"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="208" cy="262" rx="116" ry="18" fill="#4f6e58" opacity="0.14"/>
+
+  <!-- cat peeking from behind the bag -->
+  <g>
+    <path d="M286 104 L272 64 L302 82 Z" fill="#efc7a7"/>
+    <path d="M338 104 L352 64 L322 82 Z" fill="#efc7a7"/>
+    <path d="M288 96 L280 74 L297 84 Z" fill="#f5b5a6"/>
+    <path d="M336 96 L344 74 L327 84 Z" fill="#f5b5a6"/>
+    <circle cx="312" cy="112" r="42" fill="#f3cfb0"/>
+    <ellipse cx="296" cy="108" rx="4" ry="5" fill="#3f332b"/>
+    <ellipse cx="328" cy="108" rx="4" ry="5" fill="#3f332b"/>
+    <circle cx="297" cy="106" r="1.4" fill="#ffffff"/>
+    <circle cx="329" cy="106" r="1.4" fill="#ffffff"/>
+    <path d="M312 118 Q307 123 312 126 Q317 123 312 118 Z" fill="#d97f70"/>
+    <path d="M312 126 Q312 133 304 136 M312 126 Q312 133 320 136" fill="none" stroke="#8b5e4c" stroke-width="2" stroke-linecap="round"/>
+    <path d="M286 122 L270 119 M286 129 L271 133 M338 122 L354 119 M338 129 L353 133" fill="none" stroke="#8b5e4c" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- cat litter bag -->
+  <g filter="url(#shadow)">
+    <rect x="116" y="58" width="132" height="204" rx="16" fill="url(#bag)" stroke="#d3dfd2" stroke-width="2"/>
+    <path d="M116 74 Q182 52 248 74 L248 94 L116 94 Z" fill="url(#band)"/>
+    <rect x="126" y="66" width="112" height="18" rx="9" fill="#2e7357" opacity="0.35"/>
+    <rect x="130" y="108" width="104" height="82" rx="10" fill="#ffffff" opacity="0.86"/>
+    <text x="182" y="139" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#2d6b50" letter-spacing="1">TOFU</text>
+    <text x="182" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#5f8a72" letter-spacing="1.2">CAT LITTER</text>
+    <circle cx="182" cy="224" r="23" fill="#e8f4eb" stroke="#8ab89b" stroke-width="2"/>
+    <text x="182" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#2d6b50">6L</text>
+    <path d="M144 182 Q182 166 220 182" fill="none" stroke="#cfe0cf" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- paw prints -->
+  <g fill="#5f9d7b" opacity="0.75">
+    <ellipse cx="88" cy="190" rx="8" ry="7"/>
+    <ellipse cx="76" cy="177" rx="4.5" ry="5.5"/>
+    <ellipse cx="88" cy="172" rx="4.5" ry="5.5"/>
+    <ellipse cx="100" cy="177" rx="4.5" ry="5.5"/>
+    <ellipse cx="76" cy="202" rx="4.5" ry="5.5"/>
+    <ellipse cx="100" cy="202" rx="4.5" ry="5.5"/>
+  </g>
+  <g fill="#5f9d7b" opacity="0.55">
+    <ellipse cx="166" cy="276" rx="5.5" ry="4.5"/>
+    <ellipse cx="157" cy="267" rx="3" ry="3.6"/>
+    <ellipse cx="166" cy="264" rx="3" ry="3.6"/>
+    <ellipse cx="175" cy="267" rx="3" ry="3.6"/>
+  </g>
+
+  <!-- little leaves -->
+  <g fill="#6aa986" opacity="0.55">
+    <path d="M268 232 Q286 214 306 220 Q292 240 268 232 Z"/>
+    <path d="M270 236 Q284 250 304 248 Q292 232 270 236 Z"/>
+    <path d="M104 230 Q92 214 74 219 Q86 236 104 230 Z"/>
+  </g>
+</svg>
